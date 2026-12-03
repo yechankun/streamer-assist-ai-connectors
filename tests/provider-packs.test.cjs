@@ -12,6 +12,38 @@ const { makeCatalog, REPOSITORY } = require("../scripts/build-catalog.cjs");
 const adapter = id => require(`../providers/${id}/adapter.cjs`);
 const digest = bytes => crypto.createHash("sha256").update(bytes).digest("hex");
 const jobDirectory = path.join(os.tmpdir(), "saip-jobs", "one");
+
+test('CLI analysis honors the exact model capabilities returned by discovery', () => {
+  for (const id of IDS) {
+    const descriptor = adapter(id), model = 'new-cli-model';
+    for (const effort of ['high', 'ultra']) {
+      const plan = descriptor.cli.analysisPlan({ model, effort, prompt: 'fixture transcript', jobDirectory,
+        verifiedModels: [{ id: model, efforts: ['high', 'ultra'], effortsReported: true }] });
+      assert.ok(plan.args.some(arg => arg === effort || arg.includes('"'+effort+'"')) || Object.values(plan.envVars || {}).includes(effort), id+' forwards its advertised effort');
+    }
+    assert.throws(() => descriptor.cli.analysisPlan({ model, effort: 'high', prompt: 'fixture', jobDirectory, verifiedModels: [{ id: model, efforts: [] }] }), /unsupported_effort/);
+    assert.throws(() => descriptor.cli.analysisPlan({ model, effort: 'high', prompt: 'fixture', jobDirectory, verifiedModels: [] }));
+    assert.throws(() => descriptor.cli.analysisPlan({ model, effort: 'high --unsafe', prompt: 'fixture', jobDirectory, verifiedModels: [{ id: model, efforts: ['high --unsafe'] }] }), /invalid_effort/);
+  }
+  assert.throws(() => adapter('openai').cli.analysisPlan({ model: 'gpt-6.1-sol', effort: 'max', prompt: 'fixture',
+    verifiedModels: [{ id: 'gpt-6.1-sol', efforts: ['low'] }] }), /unsupported_effort/, 'runtime-reported limitations override older documented levels');
+});
+
+test('omitted capabilities use documentation while an explicit empty list or opt-out stays disabled', () => {
+  const resolve = row => adapter('google').provider.effortsFor({ mode: 'api', model: 'gemini-3.8-flash', row });
+  assert.deepEqual(resolve({ efforts: [], effortsReported: false }), ['low', 'medium', 'high']);
+  assert.deepEqual(resolve({ efforts: [], effortsReported: true }), []);
+  assert.deepEqual(resolve({ efforts: [] }), []);
+  assert.deepEqual(resolve({ efforts: ['high'], effortsReported: true, supportsEffort: false }), []);
+  assert.deepEqual(adapter('google').provider.effortsFor({ mode: 'api', model: 'unknown-model', row: { effortsReported: false } }), []);
+});
+
+test('unreported effort metadata uses verified documentation while an explicit empty list stays empty', () => {
+  const google = adapter('google').provider;
+  assert.deepEqual(google.effortsFor({ mode: 'api', model: 'gemini-3.8-flash', row: { efforts: [], effortsReported: false } }), ['low', 'medium', 'high']);
+  assert.deepEqual(google.effortsFor({ mode: 'api', model: 'gemini-3.8-flash', row: { efforts: [], effortsReported: true } }), []);
+  assert.deepEqual(google.effortsFor({ mode: 'api', model: 'unknown', row: { efforts: [], effortsReported: false } }), []);
+});
 function validatePricing(rows) {
   assert.ok(Array.isArray(rows) && rows.length > 0);
   const seen = new Set();
@@ -351,7 +383,8 @@ test("usage and source-stamped pricing validate against the adapter accounting s
   for (const id of IDS) {
     const current = adapter(id);
     assert.doesNotThrow(() => validatePricing(current.pricing));
-    assert.ok(current.pricing.every(row => row.providerId === id && row.checkedAt === "2026-10-06"));
+    const checkedAt = id === "google" ? "2026-11-28" : "2026-10-06";
+    assert.ok(current.pricing.every(row => row.providerId === id && row.checkedAt === checkedAt));
   }
   const anthropic = adapter("anthropic").api.normalizeUsage({ raw: { input_tokens: 10, cache_read_input_tokens: 3, cache_creation: { ephemeral_5m_input_tokens: 2, ephemeral_1h_input_tokens: 1 }, output_tokens: 4 } });
   assert.deepEqual(anthropic, { inputTokens: 16, uncachedInputTokens: 10, cachedInputTokens: 3, cacheWriteInputTokens: 3, cacheWrite5mInputTokens: 2, cacheWrite1hInputTokens: 1, outputTokens: 4, totalTokens: 20 });
