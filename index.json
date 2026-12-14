@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "repository": "yechankun/streamer-assist-ai-connectors",
   "abiVersion": 1,
-  "generatedAt": "2026-12-14T07:35:56.256Z",
+  "generatedAt": "2026-12-14T07:36:12.990Z",
   "catalog": {
     "schemaVersion": 1,
     "repository": "yechankun/streamer-assist-ai-connectors",
-    "generatedAt": "2026-12-14T07:35:55.100Z",
+    "generatedAt": "2026-12-14T07:36:11.626Z",
     "abiVersion": 1,
     "components": [
       {
@@ -51,11 +51,11 @@
       },
       {
         "id": "moonshot",
-        "version": "0.1.4",
+        "version": "0.2.0",
         "abiVersion": 1,
-        "asset": "moonshot-v0.1.4.saip.json",
-        "sha256": "9ef1a49d89c7db0b4944f85f33e073b388087a806703bfb6425c96560c401cef",
-        "size": 130239
+        "asset": "moonshot-v0.2.0.saip.json",
+        "sha256": "cdb040e85d5cefb65f16ce6cdd6d11a4adc116959b8319db6674e5bfa28e11a6",
+        "size": 134259
       }
     ]
   },
@@ -63,15 +63,15 @@
     "tag_name": "catalog-v1",
     "assets": [
       {
-        "id": 878430661,
+        "id": 878431721,
         "name": "catalog.json",
         "size": 1564,
-        "digest": "sha256:6cb3fdf28b901cd222e83e464f0d8a49e44b161db02234f0d5b64ee3e49b9ce8",
+        "digest": "sha256:02bba9727b9861242a3dacc3c6042e75c612bf2c210f898610f478950f16a79a",
         "browser_download_url": "https://github.com/yechankun/streamer-assist-ai-connectors/releases/download/catalog-v1/catalog.json"
       }
     ]
   },
-  "catalogBytes": "ewogICJzY2hlbWFWZXJzaW9uIjogMSwKICAicmVwb3NpdG9yeSI6ICJ5ZWNoYW5rdW4vc3RyZWFtZXItYXNzaXN0LWFpLWNvbm5lY3RvcnMiLAogICJnZW5lcmF0ZWRBdCI6ICIyMDI2LTEyLTE0VDA3OjM1OjU1LjEwMFoiLAogICJhYmlWZXJzaW9uIjogMSwKICAiY29tcG9uZW50cyI6IFsKICAgIHsKICAgICAgImlkIjogIm9wZW5haSIsCiAgICAgICJ2ZXJzaW9uIjogIjAuMi4wIiwKICAgICAgImFiaVZlcnNpb24iOiAxLAogICAgICAiYXNzZXQiOiAib3BlbmFpLXYwLjIuMC5zYWlwLmpzb24iLAogICAgICAic2hhMjU2IjogIjcwZTAxNjI2YTQ5NTM4ZjQ5OTY1MGEzNDZkYmVhZWYxODBmODg5NWJhMzZkMmUxZjgxMDM2ZGY1N2RlOWJjNmMiLAogICAgICAic2l6ZSI6IDEzNDI0MwogICAgfSwKICAgIHsKICAgICAgImlkIjogImFudGhyb3BpYyIsCiAgICAgICJ2ZXJzaW9uIjogIjAuMi4wIiwKICAgICAgImFiaVZlcnNpb24iOiAxLAogICAgICAiYXNzZXQiOiAiYW50aHJvcGljLXYwLjIuMC5zYWlwLmpzb24iLAogICAgICAic2hhMjU2IjogImViNDljNjFlZmMyZGZhMDBlNzI5NTMzOWJlZGU0NmI4ZDhiY2M4ZDJkZDhjNTU5MzNlN2FkOGExMTMzYjRhY2YiLAogICAgICAic2l6ZSI6IDEzNDI2MwogICAgfSwKICAgIHsKICAgICAgImlkIjogInhhaSIsCiAgICAgICJ2ZXJzaW9uIjogIjAuMi4wIiwKICAgICAgImFiaVZlcnNpb24iOiAxLAogICAgICAiYXNzZXQiOiAieGFpLXYwLjIuMC5zYWlwLmpzb24iLAogICAgICAic2hhMjU2IjogImQ2ZjkxYjczZTIyODczMDc3NWJmZDE4ZGMxYTIxNDJlN2MyYjYxYmUzNjk1Yzk1NzMwZDY4ZDQyZTQ5YTJjMzkiLAogICAgICAic2l6ZSI6IDEzNDIyNwogICAgfSwKICAgIHsKICAgICAgImlkIjogImdvb2dsZSIsCiAgICAgICJ2ZXJzaW9uIjogIjAuMi4wIiwKICAgICAgImFiaVZlcnNpb24iOiAxLAogICAgICAiYXNzZXQiOiAiZ29vZ2xlLXYwLjIuMC5zYWlwLmpzb24iLAogICAgICAic2hhMjU2IjogIjAxNDBiZmEzNzI5ZjQ3NjZiOTI4ODY1OGE4NjMwYjkwYTViMzdjODVmYTJiNzI2NWEzMThkMTFlMDdlODYwOTQiLAogICAgICAic2l6ZSI6IDEzNDI0MwogICAgfSwKICAgIHsKICAgICAgImlkIjogImRlZXBzZWVrIiwKICAgICAgInZlcnNpb24iOiAiMC4yLjAiLAogICAgICAiYWJpVmVyc2lvbiI6IDEsCiAgICAgICJhc3NldCI6ICJkZWVwc2Vlay12MC4yLjAuc2FpcC5qc29uIiwKICAgICAgInNoYTI1NiI6ICI0MDcxZDI0Njg3ZGJhNGI1ZDUzYWZjNTEzYTYzMmUwYWQyMzUxNjhmNGUzMGYzODJlZGNmMmU1ODA0ZjhlMGY1IiwKICAgICAgInNpemUiOiAxMzQyNTkKICAgIH0sCiAgICB7CiAgICAgICJpZCI6ICJtb29uc2hvdCIsCiAgICAgICJ2ZXJzaW9uIjogIjAuMS40IiwKICAgICAgImFiaVZlcnNpb24iOiAxLAogICAgICAiYXNzZXQiOiAibW9vbnNob3QtdjAuMS40LnNhaXAuanNvbiIsCiAgICAgICJzaGEyNTYiOiAiOWVmMWE0OWQ4OWM3ZGIwYjQ5NDRmODVmMzNlMDczYjM4ODA4N2E4MDY3MDNiZmI2NDI1Yzk2NTYwYzQwMWNlZiIsCiAgICAgICJzaXplIjogMTMwMjM5CiAgICB9CiAgXQp9Cg==",
+  "catalogBytes": "ewogICJzY2hlbWFWZXJzaW9uIjogMSwKICAicmVwb3NpdG9yeSI6ICJ5ZWNoYW5rdW4vc3RyZWFtZXItYXNzaXN0LWFpLWNvbm5lY3RvcnMiLAogICJnZW5lcmF0ZWRBdCI6ICIyMDI2LTEyLTE0VDA3OjM2OjExLjYyNloiLAogICJhYmlWZXJzaW9uIjogMSwKICAiY29tcG9uZW50cyI6IFsKICAgIHsKICAgICAgImlkIjogIm9wZW5haSIsCiAgICAgICJ2ZXJzaW9uIjogIjAuMi4wIiwKICAgICAgImFiaVZlcnNpb24iOiAxLAogICAgICAiYXNzZXQiOiAib3BlbmFpLXYwLjIuMC5zYWlwLmpzb24iLAogICAgICAic2hhMjU2IjogIjcwZTAxNjI2YTQ5NTM4ZjQ5OTY1MGEzNDZkYmVhZWYxODBmODg5NWJhMzZkMmUxZjgxMDM2ZGY1N2RlOWJjNmMiLAogICAgICAic2l6ZSI6IDEzNDI0MwogICAgfSwKICAgIHsKICAgICAgImlkIjogImFudGhyb3BpYyIsCiAgICAgICJ2ZXJzaW9uIjogIjAuMi4wIiwKICAgICAgImFiaVZlcnNpb24iOiAxLAogICAgICAiYXNzZXQiOiAiYW50aHJvcGljLXYwLjIuMC5zYWlwLmpzb24iLAogICAgICAic2hhMjU2IjogImViNDljNjFlZmMyZGZhMDBlNzI5NTMzOWJlZGU0NmI4ZDhiY2M4ZDJkZDhjNTU5MzNlN2FkOGExMTMzYjRhY2YiLAogICAgICAic2l6ZSI6IDEzNDI2MwogICAgfSwKICAgIHsKICAgICAgImlkIjogInhhaSIsCiAgICAgICJ2ZXJzaW9uIjogIjAuMi4wIiwKICAgICAgImFiaVZlcnNpb24iOiAxLAogICAgICAiYXNzZXQiOiAieGFpLXYwLjIuMC5zYWlwLmpzb24iLAogICAgICAic2hhMjU2IjogImQ2ZjkxYjczZTIyODczMDc3NWJmZDE4ZGMxYTIxNDJlN2MyYjYxYmUzNjk1Yzk1NzMwZDY4ZDQyZTQ5YTJjMzkiLAogICAgICAic2l6ZSI6IDEzNDIyNwogICAgfSwKICAgIHsKICAgICAgImlkIjogImdvb2dsZSIsCiAgICAgICJ2ZXJzaW9uIjogIjAuMi4wIiwKICAgICAgImFiaVZlcnNpb24iOiAxLAogICAgICAiYXNzZXQiOiAiZ29vZ2xlLXYwLjIuMC5zYWlwLmpzb24iLAogICAgICAic2hhMjU2IjogIjAxNDBiZmEzNzI5ZjQ3NjZiOTI4ODY1OGE4NjMwYjkwYTViMzdjODVmYTJiNzI2NWEzMThkMTFlMDdlODYwOTQiLAogICAgICAic2l6ZSI6IDEzNDI0MwogICAgfSwKICAgIHsKICAgICAgImlkIjogImRlZXBzZWVrIiwKICAgICAgInZlcnNpb24iOiAiMC4yLjAiLAogICAgICAiYWJpVmVyc2lvbiI6IDEsCiAgICAgICJhc3NldCI6ICJkZWVwc2Vlay12MC4yLjAuc2FpcC5qc29uIiwKICAgICAgInNoYTI1NiI6ICI0MDcxZDI0Njg3ZGJhNGI1ZDUzYWZjNTEzYTYzMmUwYWQyMzUxNjhmNGUzMGYzODJlZGNmMmU1ODA0ZjhlMGY1IiwKICAgICAgInNpemUiOiAxMzQyNTkKICAgIH0sCiAgICB7CiAgICAgICJpZCI6ICJtb29uc2hvdCIsCiAgICAgICJ2ZXJzaW9uIjogIjAuMi4wIiwKICAgICAgImFiaVZlcnNpb24iOiAxLAogICAgICAiYXNzZXQiOiAibW9vbnNob3QtdjAuMi4wLnNhaXAuanNvbiIsCiAgICAgICJzaGEyNTYiOiAiY2RiMDQwZTg1ZDVjZWZiNjVmMTZjZTZjZGQ2ZDExYTRhZGMxMTY5NTliODMxOWRiNjY3NGU1YmZhMjhlMTFhNiIsCiAgICAgICJzaXplIjogMTM0MjU5CiAgICB9CiAgXQp9Cg==",
   "releaseReceipts": [
     {
       "tag_name": "openai-v0.2.0",
@@ -134,14 +134,14 @@
       ]
     },
     {
-      "tag_name": "moonshot-v0.1.4",
+      "tag_name": "moonshot-v0.2.0",
       "assets": [
         {
-          "id": 829916413,
-          "name": "moonshot-v0.1.4.saip.json",
-          "size": 130239,
-          "digest": "sha256:9ef1a49d89c7db0b4944f85f33e073b388087a806703bfb6425c96560c401cef",
-          "browser_download_url": "https://github.com/yechankun/streamer-assist-ai-connectors/releases/download/moonshot-v0.1.4/moonshot-v0.1.4.saip.json"
+          "id": 878430994,
+          "name": "moonshot-v0.2.0.saip.json",
+          "size": 134259,
+          "digest": "sha256:cdb040e85d5cefb65f16ce6cdd6d11a4adc116959b8319db6674e5bfa28e11a6",
+          "browser_download_url": "https://github.com/yechankun/streamer-assist-ai-connectors/releases/download/moonshot-v0.2.0/moonshot-v0.2.0.saip.json"
         }
       ]
     }
