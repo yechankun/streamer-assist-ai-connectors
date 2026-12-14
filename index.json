@@ -2,52 +2,52 @@
   "schemaVersion": 1,
   "repository": "yechankun/streamer-assist-ai-connectors",
   "abiVersion": 1,
-  "generatedAt": "2026-12-04T01:32:07.920Z",
+  "generatedAt": "2026-12-14T07:35:56.256Z",
   "catalog": {
     "schemaVersion": 1,
     "repository": "yechankun/streamer-assist-ai-connectors",
-    "generatedAt": "2026-12-04T01:32:06.754Z",
+    "generatedAt": "2026-12-14T07:35:55.100Z",
     "abiVersion": 1,
     "components": [
       {
         "id": "openai",
-        "version": "0.1.6",
+        "version": "0.2.0",
         "abiVersion": 1,
-        "asset": "openai-v0.1.6.saip.json",
-        "sha256": "b254bb4ede45f2397e04fd5a3cbd9c574bbba292ad73778b370de7fe74159f6b",
-        "size": 130223
+        "asset": "openai-v0.2.0.saip.json",
+        "sha256": "70e01626a49538f499650a346dbeaef180f8895ba36d2e1f81036df57de9bc6c",
+        "size": 134243
       },
       {
         "id": "anthropic",
-        "version": "0.1.4",
+        "version": "0.2.0",
         "abiVersion": 1,
-        "asset": "anthropic-v0.1.4.saip.json",
-        "sha256": "5c8bfe3f7a2a38a51dcb860a67b54e756d5a750bb9871fb2c3b0b29e3c543be7",
-        "size": 130243
+        "asset": "anthropic-v0.2.0.saip.json",
+        "sha256": "eb49c61efc2dfa00e7295339bede46b8d8bcc8d2dd8c55933e7ad8a1133b4acf",
+        "size": 134263
       },
       {
         "id": "xai",
-        "version": "0.1.5",
+        "version": "0.2.0",
         "abiVersion": 1,
-        "asset": "xai-v0.1.5.saip.json",
-        "sha256": "265783756166fc749d85c36a944da49c26648fac07fb2d25ec107288517199cd",
-        "size": 130203
+        "asset": "xai-v0.2.0.saip.json",
+        "sha256": "d6f91b73e228730775bfd18dc1a2142e7c2b61be3695c95730d68d42e49a2c39",
+        "size": 134227
       },
       {
         "id": "google",
-        "version": "0.1.5",
+        "version": "0.2.0",
         "abiVersion": 1,
-        "asset": "google-v0.1.5.saip.json",
-        "sha256": "f6fbcc529c1f05d561a14f55c90574eb1cda601e3b5e7a3054b3cf80040d9141",
-        "size": 130223
+        "asset": "google-v0.2.0.saip.json",
+        "sha256": "0140bfa3729f4766b9288658a8630b90a5b37c85fa2b7265a318d11e07e86094",
+        "size": 134243
       },
       {
         "id": "deepseek",
-        "version": "0.1.4",
+        "version": "0.2.0",
         "abiVersion": 1,
-        "asset": "deepseek-v0.1.4.saip.json",
-        "sha256": "8ad2142c8ba8bff87d190bc61a08e52799c4ea85d801e3c2d67dd1bb22f87051",
-        "size": 130239
+        "asset": "deepseek-v0.2.0.saip.json",
+        "sha256": "4071d24687dba4b5d53afc513a632e0ad235168f4e30f382edcf2e5804f8e0f5",
+        "size": 134259
       },
       {
         "id": "moonshot",
@@ -63,73 +63,73 @@
     "tag_name": "catalog-v1",
     "assets": [
       {
-        "id": 829917989,
+        "id": 878430661,
         "name": "catalog.json",
         "size": 1564,
-        "digest": "sha256:a643ab89a6eec0e4bdc084fe40c28175a1f999d1645612f822fc54fe46592f28",
+        "digest": "sha256:6cb3fdf28b901cd222e83e464f0d8a49e44b161db02234f0d5b64ee3e49b9ce8",
         "browser_download_url": "https://github.com/yechankun/streamer-assist-ai-connectors/releases/download/catalog-v1/catalog.json"
       }
     ]
   },
-  "catalogBytes": "ewogICJzY2hlbWFWZXJzaW9uIjogMSwKICAicmVwb3NpdG9yeSI6ICJ5ZWNoYW5rdW4vc3RyZWFtZXItYXNzaXN0LWFpLWNvbm5lY3RvcnMiLAogICJnZW5lcmF0ZWRBdCI6ICIyMDI2LTEyLTA0VDAxOjMyOjA2Ljc1NFoiLAogICJhYmlWZXJzaW9uIjogMSwKICAiY29tcG9uZW50cyI6IFsKICAgIHsKICAgICAgImlkIjogIm9wZW5haSIsCiAgICAgICJ2ZXJzaW9uIjogIjAuMS42IiwKICAgICAgImFiaVZlcnNpb24iOiAxLAogICAgICAiYXNzZXQiOiAib3BlbmFpLXYwLjEuNi5zYWlwLmpzb24iLAogICAgICAic2hhMjU2IjogImIyNTRiYjRlZGU0NWYyMzk3ZTA0ZmQ1YTNjYmQ5YzU3NGJiYmEyOTJhZDczNzc4YjM3MGRlN2ZlNzQxNTlmNmIiLAogICAgICAic2l6ZSI6IDEzMDIyMwogICAgfSwKICAgIHsKICAgICAgImlkIjogImFudGhyb3BpYyIsCiAgICAgICJ2ZXJzaW9uIjogIjAuMS40IiwKICAgICAgImFiaVZlcnNpb24iOiAxLAogICAgICAiYXNzZXQiOiAiYW50aHJvcGljLXYwLjEuNC5zYWlwLmpzb24iLAogICAgICAic2hhMjU2IjogIjVjOGJmZTNmN2EyYTM4YTUxZGNiODYwYTY3YjU0ZTc1NmQ1YTc1MGJiOTg3MWZiMmMzYjBiMjllM2M1NDNiZTciLAogICAgICAic2l6ZSI6IDEzMDI0MwogICAgfSwKICAgIHsKICAgICAgImlkIjogInhhaSIsCiAgICAgICJ2ZXJzaW9uIjogIjAuMS41IiwKICAgICAgImFiaVZlcnNpb24iOiAxLAogICAgICAiYXNzZXQiOiAieGFpLXYwLjEuNS5zYWlwLmpzb24iLAogICAgICAic2hhMjU2IjogIjI2NTc4Mzc1NjE2NmZjNzQ5ZDg1YzM2YTk0NGRhNDljMjY2NDhmYWMwN2ZiMmQyNWVjMTA3Mjg4NTE3MTk5Y2QiLAogICAgICAic2l6ZSI6IDEzMDIwMwogICAgfSwKICAgIHsKICAgICAgImlkIjogImdvb2dsZSIsCiAgICAgICJ2ZXJzaW9uIjogIjAuMS41IiwKICAgICAgImFiaVZlcnNpb24iOiAxLAogICAgICAiYXNzZXQiOiAiZ29vZ2xlLXYwLjEuNS5zYWlwLmpzb24iLAogICAgICAic2hhMjU2IjogImY2ZmJjYzUyOWMxZjA1ZDU2MWExNGY1NWM5MDU3NGViMWNkYTYwMWUzYjVlN2EzMDU0YjNjZjgwMDQwZDkxNDEiLAogICAgICAic2l6ZSI6IDEzMDIyMwogICAgfSwKICAgIHsKICAgICAgImlkIjogImRlZXBzZWVrIiwKICAgICAgInZlcnNpb24iOiAiMC4xLjQiLAogICAgICAiYWJpVmVyc2lvbiI6IDEsCiAgICAgICJhc3NldCI6ICJkZWVwc2Vlay12MC4xLjQuc2FpcC5qc29uIiwKICAgICAgInNoYTI1NiI6ICI4YWQyMTQyYzhiYThiZmY4N2QxOTBiYzYxYTA4ZTUyNzk5YzRlYTg1ZDgwMWUzYzJkNjdkZDFiYjIyZjg3MDUxIiwKICAgICAgInNpemUiOiAxMzAyMzkKICAgIH0sCiAgICB7CiAgICAgICJpZCI6ICJtb29uc2hvdCIsCiAgICAgICJ2ZXJzaW9uIjogIjAuMS40IiwKICAgICAgImFiaVZlcnNpb24iOiAxLAogICAgICAiYXNzZXQiOiAibW9vbnNob3QtdjAuMS40LnNhaXAuanNvbiIsCiAgICAgICJzaGEyNTYiOiAiOWVmMWE0OWQ4OWM3ZGIwYjQ5NDRmODVmMzNlMDczYjM4ODA4N2E4MDY3MDNiZmI2NDI1Yzk2NTYwYzQwMWNlZiIsCiAgICAgICJzaXplIjogMTMwMjM5CiAgICB9CiAgXQp9Cg==",
+  "catalogBytes": "ewogICJzY2hlbWFWZXJzaW9uIjogMSwKICAicmVwb3NpdG9yeSI6ICJ5ZWNoYW5rdW4vc3RyZWFtZXItYXNzaXN0LWFpLWNvbm5lY3RvcnMiLAogICJnZW5lcmF0ZWRBdCI6ICIyMDI2LTEyLTE0VDA3OjM1OjU1LjEwMFoiLAogICJhYmlWZXJzaW9uIjogMSwKICAiY29tcG9uZW50cyI6IFsKICAgIHsKICAgICAgImlkIjogIm9wZW5haSIsCiAgICAgICJ2ZXJzaW9uIjogIjAuMi4wIiwKICAgICAgImFiaVZlcnNpb24iOiAxLAogICAgICAiYXNzZXQiOiAib3BlbmFpLXYwLjIuMC5zYWlwLmpzb24iLAogICAgICAic2hhMjU2IjogIjcwZTAxNjI2YTQ5NTM4ZjQ5OTY1MGEzNDZkYmVhZWYxODBmODg5NWJhMzZkMmUxZjgxMDM2ZGY1N2RlOWJjNmMiLAogICAgICAic2l6ZSI6IDEzNDI0MwogICAgfSwKICAgIHsKICAgICAgImlkIjogImFudGhyb3BpYyIsCiAgICAgICJ2ZXJzaW9uIjogIjAuMi4wIiwKICAgICAgImFiaVZlcnNpb24iOiAxLAogICAgICAiYXNzZXQiOiAiYW50aHJvcGljLXYwLjIuMC5zYWlwLmpzb24iLAogICAgICAic2hhMjU2IjogImViNDljNjFlZmMyZGZhMDBlNzI5NTMzOWJlZGU0NmI4ZDhiY2M4ZDJkZDhjNTU5MzNlN2FkOGExMTMzYjRhY2YiLAogICAgICAic2l6ZSI6IDEzNDI2MwogICAgfSwKICAgIHsKICAgICAgImlkIjogInhhaSIsCiAgICAgICJ2ZXJzaW9uIjogIjAuMi4wIiwKICAgICAgImFiaVZlcnNpb24iOiAxLAogICAgICAiYXNzZXQiOiAieGFpLXYwLjIuMC5zYWlwLmpzb24iLAogICAgICAic2hhMjU2IjogImQ2ZjkxYjczZTIyODczMDc3NWJmZDE4ZGMxYTIxNDJlN2MyYjYxYmUzNjk1Yzk1NzMwZDY4ZDQyZTQ5YTJjMzkiLAogICAgICAic2l6ZSI6IDEzNDIyNwogICAgfSwKICAgIHsKICAgICAgImlkIjogImdvb2dsZSIsCiAgICAgICJ2ZXJzaW9uIjogIjAuMi4wIiwKICAgICAgImFiaVZlcnNpb24iOiAxLAogICAgICAiYXNzZXQiOiAiZ29vZ2xlLXYwLjIuMC5zYWlwLmpzb24iLAogICAgICAic2hhMjU2IjogIjAxNDBiZmEzNzI5ZjQ3NjZiOTI4ODY1OGE4NjMwYjkwYTViMzdjODVmYTJiNzI2NWEzMThkMTFlMDdlODYwOTQiLAogICAgICAic2l6ZSI6IDEzNDI0MwogICAgfSwKICAgIHsKICAgICAgImlkIjogImRlZXBzZWVrIiwKICAgICAgInZlcnNpb24iOiAiMC4yLjAiLAogICAgICAiYWJpVmVyc2lvbiI6IDEsCiAgICAgICJhc3NldCI6ICJkZWVwc2Vlay12MC4yLjAuc2FpcC5qc29uIiwKICAgICAgInNoYTI1NiI6ICI0MDcxZDI0Njg3ZGJhNGI1ZDUzYWZjNTEzYTYzMmUwYWQyMzUxNjhmNGUzMGYzODJlZGNmMmU1ODA0ZjhlMGY1IiwKICAgICAgInNpemUiOiAxMzQyNTkKICAgIH0sCiAgICB7CiAgICAgICJpZCI6ICJtb29uc2hvdCIsCiAgICAgICJ2ZXJzaW9uIjogIjAuMS40IiwKICAgICAgImFiaVZlcnNpb24iOiAxLAogICAgICAiYXNzZXQiOiAibW9vbnNob3QtdjAuMS40LnNhaXAuanNvbiIsCiAgICAgICJzaGEyNTYiOiAiOWVmMWE0OWQ4OWM3ZGIwYjQ5NDRmODVmMzNlMDczYjM4ODA4N2E4MDY3MDNiZmI2NDI1Yzk2NTYwYzQwMWNlZiIsCiAgICAgICJzaXplIjogMTMwMjM5CiAgICB9CiAgXQp9Cg==",
   "releaseReceipts": [
     {
-      "tag_name": "openai-v0.1.6",
+      "tag_name": "openai-v0.2.0",
       "assets": [
         {
-          "id": 829915367,
-          "name": "openai-v0.1.6.saip.json",
-          "size": 130223,
-          "digest": "sha256:b254bb4ede45f2397e04fd5a3cbd9c574bbba292ad73778b370de7fe74159f6b",
-          "browser_download_url": "https://github.com/yechankun/streamer-assist-ai-connectors/releases/download/openai-v0.1.6/openai-v0.1.6.saip.json"
+          "id": 878429621,
+          "name": "openai-v0.2.0.saip.json",
+          "size": 134243,
+          "digest": "sha256:70e01626a49538f499650a346dbeaef180f8895ba36d2e1f81036df57de9bc6c",
+          "browser_download_url": "https://github.com/yechankun/streamer-assist-ai-connectors/releases/download/openai-v0.2.0/openai-v0.2.0.saip.json"
         }
       ]
     },
     {
-      "tag_name": "anthropic-v0.1.4",
+      "tag_name": "anthropic-v0.2.0",
       "assets": [
         {
-          "id": 829915770,
-          "name": "anthropic-v0.1.4.saip.json",
-          "size": 130243,
-          "digest": "sha256:5c8bfe3f7a2a38a51dcb860a67b54e756d5a750bb9871fb2c3b0b29e3c543be7",
-          "browser_download_url": "https://github.com/yechankun/streamer-assist-ai-connectors/releases/download/anthropic-v0.1.4/anthropic-v0.1.4.saip.json"
+          "id": 878429702,
+          "name": "anthropic-v0.2.0.saip.json",
+          "size": 134263,
+          "digest": "sha256:eb49c61efc2dfa00e7295339bede46b8d8bcc8d2dd8c55933e7ad8a1133b4acf",
+          "browser_download_url": "https://github.com/yechankun/streamer-assist-ai-connectors/releases/download/anthropic-v0.2.0/anthropic-v0.2.0.saip.json"
         }
       ]
     },
     {
-      "tag_name": "xai-v0.1.5",
+      "tag_name": "xai-v0.2.0",
       "assets": [
         {
-          "id": 829915866,
-          "name": "xai-v0.1.5.saip.json",
-          "size": 130203,
-          "digest": "sha256:265783756166fc749d85c36a944da49c26648fac07fb2d25ec107288517199cd",
-          "browser_download_url": "https://github.com/yechankun/streamer-assist-ai-connectors/releases/download/xai-v0.1.5/xai-v0.1.5.saip.json"
+          "id": 878429751,
+          "name": "xai-v0.2.0.saip.json",
+          "size": 134227,
+          "digest": "sha256:d6f91b73e228730775bfd18dc1a2142e7c2b61be3695c95730d68d42e49a2c39",
+          "browser_download_url": "https://github.com/yechankun/streamer-assist-ai-connectors/releases/download/xai-v0.2.0/xai-v0.2.0.saip.json"
         }
       ]
     },
     {
-      "tag_name": "google-v0.1.5",
+      "tag_name": "google-v0.2.0",
       "assets": [
         {
-          "id": 829915998,
-          "name": "google-v0.1.5.saip.json",
-          "size": 130223,
-          "digest": "sha256:f6fbcc529c1f05d561a14f55c90574eb1cda601e3b5e7a3054b3cf80040d9141",
-          "browser_download_url": "https://github.com/yechankun/streamer-assist-ai-connectors/releases/download/google-v0.1.5/google-v0.1.5.saip.json"
+          "id": 878430064,
+          "name": "google-v0.2.0.saip.json",
+          "size": 134243,
+          "digest": "sha256:0140bfa3729f4766b9288658a8630b90a5b37c85fa2b7265a318d11e07e86094",
+          "browser_download_url": "https://github.com/yechankun/streamer-assist-ai-connectors/releases/download/google-v0.2.0/google-v0.2.0.saip.json"
         }
       ]
     },
     {
-      "tag_name": "deepseek-v0.1.4",
+      "tag_name": "deepseek-v0.2.0",
       "assets": [
         {
-          "id": 829916111,
-          "name": "deepseek-v0.1.4.saip.json",
-          "size": 130239,
-          "digest": "sha256:8ad2142c8ba8bff87d190bc61a08e52799c4ea85d801e3c2d67dd1bb22f87051",
-          "browser_download_url": "https://github.com/yechankun/streamer-assist-ai-connectors/releases/download/deepseek-v0.1.4/deepseek-v0.1.4.saip.json"
+          "id": 878430020,
+          "name": "deepseek-v0.2.0.saip.json",
+          "size": 134259,
+          "digest": "sha256:4071d24687dba4b5d53afc513a632e0ad235168f4e30f382edcf2e5804f8e0f5",
+          "browser_download_url": "https://github.com/yechankun/streamer-assist-ai-connectors/releases/download/deepseek-v0.2.0/deepseek-v0.2.0.saip.json"
         }
       ]
     },
