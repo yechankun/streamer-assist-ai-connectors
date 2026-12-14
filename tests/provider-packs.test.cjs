@@ -384,7 +384,11 @@ test("usage and source-stamped pricing validate against the adapter accounting s
     const current = adapter(id);
     assert.doesNotThrow(() => validatePricing(current.pricing));
     const checkedAt = id === "google" ? "2026-11-28" : "2026-10-06";
-    assert.ok(current.pricing.every(row => row.providerId === id && row.checkedAt === checkedAt));
+    const updated = new Set(["gpt-6.2-astra", "gpt-6.2-sol", "claude-fable-5-2", "claude-opus-5-5", "claude-sonnet-5-5", "gemini-4-carbon"]);
+    for (const row of current.pricing) {
+      assert.equal(row.providerId, id);
+      assert.equal(row.checkedAt, updated.has(row.modelId) ? "2026-12-14" : checkedAt);
+    }
   }
   const anthropic = adapter("anthropic").api.normalizeUsage({ raw: { input_tokens: 10, cache_read_input_tokens: 3, cache_creation: { ephemeral_5m_input_tokens: 2, ephemeral_1h_input_tokens: 1 }, output_tokens: 4 } });
   assert.deepEqual(anthropic, { inputTokens: 16, uncachedInputTokens: 10, cachedInputTokens: 3, cacheWriteInputTokens: 3, cacheWrite5mInputTokens: 2, cacheWrite1hInputTokens: 1, outputTokens: 4, totalTokens: 20 });

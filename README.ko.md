@@ -4,6 +4,12 @@
 
 컴포넌트 ID는 `openai`, `anthropic`, `xai`, `google`, `deepseek`, `moonshot`입니다. 각 공급자는 `providers/<id>/`에 있으며 `manifest.json`에서 자체 시맨틱 버전을 관리합니다. 릴리스 태그 형식은 `<id>-v<version>`입니다. 한 공급자 변경에 다른 공급자의 버전을 올릴 필요가 없습니다.
 
+## 0.2.0 이미지 입력
+
+6개 API 어댑터에 `api.imageInput = "jpeg-v1"`을 추가했습니다. 이미지 지원 모델을 선택하면 `images` 배열로 순서가 지정된 JPEG를 최대 16장, base64 합계 1,800,000자까지 전달합니다. OpenAI CLI는 `imageCount`에 따라 분리된 작업 폴더의 JPEG를 순서대로 첨부합니다. 사용자 동의와 임시 파일 생성·정리는 호스트 앱이 담당합니다. 텍스트 전용 요청은 기존 형식을 유지합니다.
+
+[OpenAI 이미지 입력](https://developers.openai.com/api/docs/guides/images-vision/), [Codex CLI](https://developers.openai.com/codex/cli/reference/), [DeepSeek 이미지 입력](https://api-docs.deepseek.com/guides/vision/)을 참고하세요. 실제 모델 목록은 연결한 계정에서 조회하고 가격 정보에는 출처와 확인 날짜를 기록합니다.
+
 ## 어댑터 경계
 
 각 어댑터는 ABI 버전 1을 구현합니다. 공급자별 API 요청 본문과 스트림 이벤트 변환, 사용량 정규화, CLI 분석 계획과 모델 검색 파싱, 할당량 매핑, 가격 스냅샷, 공식 CLI 릴리스 메타데이터를 제공합니다. HTTP 전송, 취소, 응답 크기 제한, 프로세스 실행, 경로 검증, 자격 증명 암호화와 저장은 데스크톱 앱이 담당합니다. API 키는 메모리의 함수 인수로만 전달하며 저장소에 저장하거나 모델 목록 URL에 넣지 않습니다.

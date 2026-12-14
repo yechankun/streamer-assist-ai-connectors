@@ -4,6 +4,12 @@ This repository publishes small, independently versioned provider adapters for S
 
 The six component IDs are `openai`, `anthropic`, `xai`, `google`, `deepseek`, and `moonshot`. Each lives under `providers/<id>/` and has its own semantic version in `manifest.json`. Release tags use `<id>-v<version>`; publishing one provider does not require changing the other five.
 
+## Image inputs in 0.2.0
+
+All six API adapters advertise `api.imageInput = "jpeg-v1"`. An optional ordered `images` array accepts up to 16 inline JPEGs with a combined limit of 1,800,000 base64 characters. The selected model must support images. The OpenAI CLI plan also accepts `imageCount` and attaches isolated local JPEG files in order. The host owns confirmation, temporary files and cleanup. Text-only requests keep their original format.
+
+Provider references include [OpenAI image inputs](https://developers.openai.com/api/docs/guides/images-vision/), [Codex CLI](https://developers.openai.com/codex/cli/reference/) and [DeepSeek vision](https://api-docs.deepseek.com/guides/vision/). Model discovery remains account-specific. Pricing snapshots include source URLs and dates.
+
 ## Adapter boundary
 
 Adapters implement ABI version 1. They describe provider-specific HTTP request bodies and event mappings, usage normalization, CLI analysis plans, CLI model discovery parsing, quota mapping, pricing snapshots, and official CLI release metadata. The desktop owns HTTP transport, cancellation, response limits, process creation, path validation, credentials, encryption, and storage. Adapters receive API keys only as in-memory function arguments; no key is persisted in this repository or included in a model-list URL.
