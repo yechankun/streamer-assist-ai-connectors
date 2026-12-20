@@ -4,6 +4,12 @@
 
 컴포넌트 ID는 `openai`, `anthropic`, `xai`, `google`, `deepseek`, `moonshot`입니다. 각 공급자는 `providers/<id>/`에 있으며 `manifest.json`에서 자체 시맨틱 버전을 관리합니다. 릴리스 태그 형식은 `<id>-v<version>`입니다. 한 공급자 변경에 다른 공급자의 버전을 올릴 필요가 없습니다.
 
+## 0.2.1 분석 결과 처리
+
+OpenAI와 DeepSeek의 Codex, Claude, Grok, Google Antigravity, Kimi에서 최종 답변을 읽는 방식을 수정했습니다. 스트리밍 중간 결과와 완성된 답변이 함께 도착해도 내용이 반복되지 않습니다. OpenAI와 Anthropic 호환 API에서 이벤트 이름 없이 전송하는 응답도 처리합니다.
+
+여러 줄의 방송 기록을 CLI로 분석하려면 Streamer Assist도 0.4.19 이상으로 업데이트하세요. **설정 → AI 연결 → 고급 관리**에서 연결 모듈 버전을 확인할 수 있습니다.
+
 ## 0.2.0 이미지 입력
 
 6개 API 어댑터에 `api.imageInput = "jpeg-v1"`을 추가했습니다. 이미지 지원 모델을 선택하면 `images` 배열로 순서가 지정된 JPEG를 최대 16장, base64 합계 1,800,000자까지 전달합니다. OpenAI CLI는 `imageCount`에 따라 분리된 작업 폴더의 JPEG를 순서대로 첨부합니다. 사용자 동의와 임시 파일 생성·정리는 호스트 앱이 담당합니다. 텍스트 전용 요청은 기존 형식을 유지합니다.

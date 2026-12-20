@@ -13,6 +13,26 @@ const adapter = id => require(`../providers/${id}/adapter.cjs`);
 const digest = bytes => crypto.createHash("sha256").update(bytes).digest("hex");
 const jobDirectory = path.join(os.tmpdir(), "saip-jobs", "one");
 
+test("Codex exec JSONL uses the completed assistant answer, never commentary or tool output", () => {
+  for (const id of ["openai", "deepseek"]) {
+    const parse = event => adapter(id).cli.parseEvent({ event });
+    const item = { id: "item_3", type: "agent_message", text: "질문 모음 ✅" };
+    for (const answer of [item, { ...item, phase: "final_answer" }, { ...item, type: "agentMessage" }]) {
+      assert.deepEqual(parse({ type: "item.completed", item: answer }), { text: item.text });
+    }
+    assert.deepEqual(parse({ type: "item.started", item }), {});
+    for (const change of [{ type: "reasoning" }, { type: "command_execution" }, { phase: "commentary" },
+      { phase: "partial_answer" }, { text: " " }, { text: ["untrusted"] }]) {
+      assert.deepEqual(parse({ type: "item.completed", item: { ...item, ...change } }), {});
+    }
+    assert.equal(parse({ type: "item.completed", item: { type: "function_call" } }).toolRequest, true);
+    assert.equal(parse({ type: "turn.failed" }).error, "cli_provider_error");
+    const end = parse({ type: "turn.completed", usage: { input_tokens: 45, output_tokens: 10 } });
+    assert.equal(end.done, true);
+    assert.equal(end.usage.outputTokens, 10);
+  }
+});
+
 test('CLI analysis honors the exact model capabilities returned by discovery', () => {
   for (const id of IDS) {
     const descriptor = adapter(id), model = 'new-cli-model';

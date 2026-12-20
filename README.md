@@ -4,6 +4,12 @@ This repository publishes small, independently versioned provider adapters for S
 
 The six component IDs are `openai`, `anthropic`, `xai`, `google`, `deepseek`, and `moonshot`. Each lives under `providers/<id>/` and has its own semantic version in `manifest.json`. Release tags use `<id>-v<version>`; publishing one provider does not require changing the other five.
 
+## Analysis results in 0.2.1
+
+The adapters now read final answers from Codex (OpenAI and DeepSeek), Claude, Grok, Google Antigravity and Kimi. A final answer can follow streamed text without repeating it. OpenAI and Anthropic compatible APIs can also send events with only a data field.
+
+Update Streamer Assist to 0.4.19 or later for multiline CLI requests. Check the connector version under **설정 → AI 연결 → 고급 관리**.
+
 ## Image inputs in 0.2.0
 
 All six API adapters advertise `api.imageInput = "jpeg-v1"`. An optional ordered `images` array accepts up to 16 inline JPEGs with a combined limit of 1,800,000 base64 characters. The selected model must support images. The OpenAI CLI plan also accepts `imageCount` and attaches isolated local JPEG files in order. The host owns confirmation, temporary files and cleanup. Text-only requests keep their original format.
